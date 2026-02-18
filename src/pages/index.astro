@@ -4,13 +4,12 @@ import Navbar from '../components/Navbar.astro';
 import Hero from '../components/Hero.astro';
 import Services from '../components/Services.astro';
 import Trust from '../components/Trust.astro';
-import Process from '../components/Process.astro';
-import About from '../components/About.astro';
 import Contact from '../components/Contact.astro';
+import CTA from '../components/CTA.astro';
 import Footer from '../components/Footer.astro';
 
-const title = "Escribanía Rodríguez – Seguridad y Respaldo Legal en Buenos Aires";
-const description = "Ofrecemos servicios notariales con más de 20 años de experiencia. Especialistas en escrituras, certificaciones de firma, poderes y sucesiones. Atención personalizada en Puerto Madero.";
+const title = "Estudio Contable Pérez – Monotributo y Empresas";
+const description = "Asesoramiento fiscal para monotributistas y PyMEs. Servicios de monotributo, IVA, DDJJ, sueldos y trámites AFIP.";
 ---
 
 <Layout title={title} description={description}>
@@ -19,9 +18,8 @@ const description = "Ofrecemos servicios notariales con más de 20 años de expe
 		<Hero />
 		<Services />
 		<Trust />
-		<Process />
-		<About />
 		<Contact />
+		<CTA />
 	</main>
 	<Footer />
 </Layout>
